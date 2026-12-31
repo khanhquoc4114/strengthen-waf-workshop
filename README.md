@@ -1,7 +1,5 @@
 # Strengthen your web application defenses with AWS WAF
 
-Workshop AWS WAF viết bằng Docusaurus. Nội dung chuyển từ bản Hugo [AWS_Workshop_StrengthenWAF](https://github.com/PNg-HA/AWS_Workshop_StrengthenWAF), chỉ có tiếng Anh.
-
 ## Nội dung
 
 | Module | Chủ đề |
